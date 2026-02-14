@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+  <title>Art Gallery | Funnkar Global Network</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #000000;
+      color: #f3f0e8;
+      font-family: 'Aceh Bold', serif;
+    }
+
+    .fade-in {
+      animation: fadeIn 1.5s ease-in;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.05);
+      z-index: 10;
+    }
+
+    .gallery-img {
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="bg-black py-4 px-6 md:px-8 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-red-500">Funnkar</h1>
+  
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden" x-data="{ open: false }">
+      <button @click="open = !open" class="text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24">
+          <path x-show="!open" stroke-linecap="round" stroke-linejoin="round"
+            d="M4 6h16M4 12h16M4 18h16" />
+          <path x-show="open" stroke-linecap="round" stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+  
+      <!-- Mobile Menu -->
+      <div x-show="open" @click.outside="open = false"
+        class="absolute top-16 left-0 w-full bg-black text-white space-y-4 px-6 py-4 md:hidden z-50 transition-all duration-300">
+        <a href="index.html" class="block hover:text-red-400">Home</a>
+        <a href="about.html" class="block hover:text-red-400">About</a>
+        <a href="gallery.html" class="block hover:text-red-400">Gallery</a>
+        <a href="event.html" class="block hover:text-red-400">Events</a>
+        <a href="article.html" class="block hover:text-red-400">Articles</a>
+        <a href="privacypolicy.html" class="block hover:text-red-400">Privacy Policy</a>
+      </div>
+    </div>
+  
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex space-x-6 text-white">
+      <a href="index.html" class="hover:text-red-400">Home</a>
+      <a href="about.html" class="hover:text-red-400">About</a>
+      <a href="gallery.html" class="hover:text-red-400">Gallery</a>
+      <a href="event.html" class="hover:text-red-400">Events</a>
+      <a href="article.html" class="hover:text-red-400">Articles</a>
+      <a href="privacypolicy.html" class="hover:text-red-400">Privacy Policy</a>
+    </nav>
+  </header>
+  
+
+  <!-- Hero -->
+<section class="relative bg-cover bg-center h-[85vh] flex items-center justify-center fade-up">
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover opacity-60 z-0">
+      <source src="2.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  
+    <!-- Overlay Content -->
+    <div class="bg-black bg-opacity-50 p-10 rounded-xl text-center z-10">
+      <h2 class="text-4xl md:text-6xl font-bold text-white">Art Gallery</h2>
+      <p class="text-lg md:text-xl text-gray-200 mt-4 max-w-3xl mx-auto">
+        Explore the diverse and vibrant creations of the Funnkar Global Network – a visual journey of imagination and culture.
+      </p>
+    </div>
+  </section>
+  
+
+  <!-- Gallery Grid -->
+  <section class="px-6 md:px-20 py-16">
+    <h3 class="text-3xl md:text-4xl font-bold text-red-500 text-center mb-12 fade-up">Our Featured Artworks</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 fade-up">
+      <!-- Gallery Item Example -->
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a1.jpg" alt="Artwork 1" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @hueflakes</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a2.jpg" alt="Artwork 2" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @arjundas2009</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a3.jpg" alt="Artwork 3" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @hariwilly2404 </p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a4.webp" alt="Artwork 4" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @stefanova.kat</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a5.jpg" alt="Artwork 1" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @pure.drawing</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a6.webp" alt="Artwork 2" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @pure.drawing </p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a7.webp" alt="Artwork 3" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @textrnr</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a8.webp" alt="Artwork 4" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @emptystillinfinite</p>
+        </div>
+      </div>
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a9.webp" alt="Artwork 1" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @theartriddler</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a10.webp" alt="Artwork 2" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @septembrenell</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a11.jpg" alt="Artwork 3" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @sophiegreenfineart</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a12.webp" alt="Artwork 4" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @shollyarts</p>
+        </div>
+      </div>
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a13.webp" alt="Artwork 1" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold"> by Master @harithadoju</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a14.webp" alt="Artwork 2" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @natalii_kuznetsova</p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a15.jpg" alt="Artwork 3" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @boluikuemonisan </p>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+        <img src="a16.jpg" alt="Artwork 4" class="gallery-img w-full h-80 object-cover"/>
+        <div class="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+          <p class="text-white text-lg font-semibold">by Artist @paintyousohard</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-12 bg-red-500 text-white text-center fade-up">
+    <h3 class="text-2xl font-bold mb-4">Join Our Artistic Journey</h3>
+    <p class="mb-6">Are you an artist who wants to be featured? Connect with us and showcase your work.</p>
+    <a href="about.html#contact" class="bg-white text-red-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition">Get Involved</a>
+  </section>
+
+<!-- Contact -->
+<section class="bg-[#111] px-8 md:px-20 py-16 fade-in text-center md:text-center">
+  <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+  <p class="text-lg mb-2">Email: <a href="mailto:info@funnkar.com" class="text-red-400 underline">info@funnkar.com</a></p>
+  <p class="mb-6 text-lg">New York, NY</p>
+  <div class="flex space-x-6 justify-center mb-6">
+    <a href="#"><img src="fb.png" alt="Facebook" class="w-10 "/></a>
+    <a href="#"><img src="x.png" alt="Twitter" class="w-10"/></a>
+    <a href="#"><img src="insta.png" alt="Instagram" class="w-10"/></a>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm text-gray-500 py-6 bg-black">
+    © 2025 Funnkar Global Network. All rights reserved.
+  </footer>
+
+</body>
+</html>

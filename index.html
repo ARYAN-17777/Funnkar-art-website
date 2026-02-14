@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Funnkar Global Network</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Funnkar Logo" class="w-12 h-12 rounded-full" />
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn">
+        <i class="fas fa-bars menu-icon"></i>
+        <i class="fas fa-times close-icon hidden"></i>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="event.html" class="nav-link">Events</a>
+        <a href="article.html" class="nav-link">Articles</a>
+        <a href="privacypolicy.html" class="nav-link">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Background video -->
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="1.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <h1 class="hero-title">FUNNKAR <span style="color: var(--primary);">GLOBAL NETWORK</span></h1>
+      <p class="hero-subtitle">Celebrating and preserving global art and cultural heritage through vibrant exhibitions and powerful storytelling.</p>
+      <div class="hero-btns">
+        <a href="about.html" class="btn btn-primary">Learn More</a>
+        <a href="gallery.html" class="btn btn-secondary">Explore Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" style="background-color: var(--gray-dark);">
+    <div class="container">
+      <h2 class="section-title fade-in">About Us</h2>
+
+      <div class="about-grid fade-in">
+        <div class="about-img">
+          <img src="about1.webp" alt="Cultural Expression" />
+        </div>
+        <div class="about-content">
+          <h3>Our Mission</h3>
+          <p>Funnkar Global Network is committed to celebrating and preserving global art and cultural heritage. Through vibrant exhibitions, engaging events, and powerful storytelling, we spotlight diverse artistic expressions and honor timeless traditions from around the world.</p>
+          <a href="about.html" class="btn btn-primary">About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section" style="background-color: var(--dark);">
+    <div class="container">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 text-center fade-in">
+        <div>
+          <i class="fas fa-paint-brush text-4xl text-primary mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2"><span class="counter" data-target="150">0</span>+</h3>
+          <p>Artists Featured</p>
+        </div>
+        <div>
+          <i class="fas fa-globe-americas text-4xl text-primary mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2"><span class="counter" data-target="35">0</span>+</h3>
+          <p>Countries Represented</p>
+        </div>
+        <div>
+          <i class="fas fa-calendar-alt text-4xl text-primary mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2"><span class="counter" data-target="75">0</span>+</h3>
+          <p>Events Hosted</p>
+        </div>
+        <div>
+          <i class="fas fa-users text-4xl text-primary mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2"><span class="counter" data-target="10000">0</span>+</h3>
+          <p>Community Members</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Preview -->
+  <section class="section" style="background-color: var(--gray-dark);">
+    <div class="container">
+      <h2 class="section-title fade-in">Featured Artworks</h2>
+
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item" data-category="painting">
+          <img src="h1.webp" alt="Art 1" class="gallery-img" />
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Vibrant Expression</h3>
+            <p class="gallery-artist">by Artist @hueflakes</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="sculpture">
+          <img src="h2.webp" alt="Art 2" class="gallery-img" />
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Cultural Heritage</h3>
+            <p class="gallery-artist">by Artist @arjundas2009</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="digital">
+          <img src="h3.webp" alt="Art 3" class="gallery-img" />
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Modern Perspective</h3>
+            <p class="gallery-artist">by Artist @hariwilly2404</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="traditional">
+          <img src="h4.webp" alt="Art 4" class="gallery-img" />
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Heritage Reimagined</h3>
+            <p class="gallery-artist">by Artist @stefanova.kat</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-10 fade-in">
+        <a href="gallery.html" class="btn btn-primary">View Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Events -->
+  <section class="section" style="background-color: var(--dark);">
+    <div class="container">
+      <h2 class="section-title fade-in">Upcoming Events</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 fade-in">
+        <div class="bg-gray-dark p-6 rounded-lg shadow-lg">
+          <div class="mb-4">
+            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm">May 15, 2025</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Cultural Heritage Exhibition</h3>
+          <p class="mb-4">A showcase of traditional artworks from across Asia, featuring both established and emerging artists.</p>
+          <a href="event.html" class="text-primary hover:underline">Learn More →</a>
+        </div>
+
+        <div class="bg-gray-dark p-6 rounded-lg shadow-lg">
+          <div class="mb-4">
+            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm">June 8, 2025</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Artist Workshop Series</h3>
+          <p class="mb-4">Join our hands-on workshops led by renowned artists, exploring various techniques and styles.</p>
+          <a href="event.html" class="text-primary hover:underline">Learn More →</a>
+        </div>
+
+        <div class="bg-gray-dark p-6 rounded-lg shadow-lg">
+          <div class="mb-4">
+            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm">July 22, 2025</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Global Art Summit</h3>
+          <p class="mb-4">A three-day conference bringing together artists, curators, and art enthusiasts from around the world.</p>
+          <a href="event.html" class="text-primary hover:underline">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" style="background-color: var(--gray-dark);">
+    <div class="container">
+      <h2 class="section-title fade-in">What People Say</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 fade-in">
+        <div class="bg-dark p-6 rounded-lg shadow-lg relative">
+          <i class="fas fa-quote-left text-4xl text-primary opacity-20 absolute top-4 left-4"></i>
+          <p class="mb-4 relative z-10">Funnkar has created a space where artists from diverse backgrounds can come together and share their unique perspectives. Their exhibitions are always thought-provoking and beautifully curated.</p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+              <img src="a5.jpg" alt="Sarah Chen" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <h4 class="font-bold">Sarah Chen</h4>
+              <p class="text-sm text-gray">Art Critic, The Cultural Review</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-dark p-6 rounded-lg shadow-lg relative">
+          <i class="fas fa-quote-left text-4xl text-primary opacity-20 absolute top-4 left-4"></i>
+          <p class="mb-4 relative z-10">As an emerging artist, Funnkar provided me with an incredible platform to showcase my work. Their commitment to supporting diverse voices in the art world is unmatched.</p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+              <img src="a8.webp" alt="Marcus Johnson" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <h4 class="font-bold">Marcus Johnson</h4>
+              <p class="text-sm text-gray">Visual Artist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" style="background-color: var(--dark);">
+    <div class="container">
+      <h2 class="section-title fade-in">Get in Touch</h2>
+
+      <div class="contact-container fade-in">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt contact-icon"></i>
+            <div>
+              <h3 class="text-xl font-bold mb-2">Our Location</h3>
+              <p>123 Art District, New York, NY 10001</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fas fa-envelope contact-icon"></i>
+            <div>
+              <h3 class="text-xl font-bold mb-2">Email Us</h3>
+              <p><a href="mailto:info@funnkar.com" class="hover:text-primary">info@funnkar.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fas fa-phone contact-icon"></i>
+            <div>
+              <h3 class="text-xl font-bold mb-2">Call Us</h3>
+              <p><a href="tel:+12125551234" class="hover:text-primary">+1 (212) 555-1234</a></p>
+            </div>
+          </div>
+
+          <div class="social-links mt-6">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Enter your message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Funnkar</div>
+          <p class="footer-about">Celebrating and preserving global art and cultural heritage through vibrant exhibitions and powerful storytelling.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="gallery.html" class="footer-link">Gallery</a>
+            <a href="event.html" class="footer-link">Events</a>
+            <a href="article.html" class="footer-link">Articles</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact Us</h3>
+          <div class="footer-links">
+            <p>123 Art District, New York, NY 10001</p>
+            <p>Email: <a href="mailto:info@funnkar.com" class="hover:text-primary">info@funnkar.com</a></p>
+            <p>Phone: <a href="tel:+12125551234" class="hover:text-primary">+1 (212) 555-1234</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Funnkar Global Network. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img">
+      <div class="lightbox-caption"></div>
+      <div class="lightbox-close"><i class="fas fa-times"></i></div>
+      <div class="lightbox-prev"><i class="fas fa-chevron-left"></i></div>
+      <div class="lightbox-next"><i class="fas fa-chevron-right"></i></div>
+    </div>
+  </div>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+  <title>Privacy Policy | Funnkar Global Network</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #7300a9;
+      color: #f3f0e8;
+      font-family: 'Aceh Bold', serif;
+    }
+    .fade-in {
+      animation: fadeIn 1.5s ease-in;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="leading-relaxed tracking-wide">
+
+  <!-- Responsive Header -->
+<header class="bg-black py-4 px-6 md:px-8 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-red-500">Funnkar</h1>
+  
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden" x-data="{ open: false }">
+      <button @click="open = !open" class="text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24">
+          <path x-show="!open" stroke-linecap="round" stroke-linejoin="round"
+            d="M4 6h16M4 12h16M4 18h16" />
+          <path x-show="open" stroke-linecap="round" stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+  
+      <!-- Mobile Menu -->
+      <div x-show="open" @click.outside="open = false"
+        class="absolute top-16 left-0 w-full bg-black text-white space-y-4 px-6 py-4 md:hidden z-50 transition-all duration-300">
+        <a href="index.html" class="block hover:text-red-400">Home</a>
+        <a href="about.html" class="block hover:text-red-400">About</a>
+        <a href="gallery.html" class="block hover:text-red-400">Gallery</a>
+        <a href="event.html" class="block hover:text-red-400">Events</a>
+        <a href="article.html" class="block hover:text-red-400">Articles</a>
+        <a href="privacypolicy.html" class="block hover:text-red-400">Privacy Policy</a>
+      </div>
+    </div>
+  
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex space-x-6 text-white">
+      <a href="index.html" class="hover:text-red-400">Home</a>
+      <a href="about.html" class="hover:text-red-400">About</a>
+      <a href="gallery.html" class="hover:text-red-400">Gallery</a>
+      <a href="event.html" class="hover:text-red-400">Events</a>
+      <a href="article.html" class="hover:text-red-400">Articles</a>
+      <a href="privacypolicy.html" class="hover:text-red-400">Privacy Policy</a>
+    </nav>
+  </header>
+  
+  <!-- Hero Section -->
+  <section class="relative bg-cover bg-center h-[50vh] flex items-center justify-center fade-in" style="background-image: url('privacybg.heic');">
+    <div class="bg-black bg-opacity-70 p-10 rounded-xl text-center">
+      <h2 class="text-4xl md:text-5xl font-bold text-white">Privacy Policy</h2>
+      <p class="text-md md:text-lg text-gray-300 mt-4">Your privacy is important to us. Here's how we protect and handle your data.</p>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <section class="py-16 px-6 md:px-24 fade-in max-w-5xl mx-auto">
+    <h3 class="text-3xl font-bold text-red-500 mb-8">Policy Overview</h3>
+
+    <div class="space-y-12">
+      <div>
+        <h4 class="text-2xl font-semibold mb-3">1. Information We Collect</h4>
+        <p class="text-base text-gray-300">
+          We collect personal information that you provide directly to us, such as your name, email address, and any other information you choose to provide. We may also collect data automatically through cookies and analytics tools.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-2xl font-semibold mb-3">2. How We Use Your Information</h4>
+        <p class="text-base text-gray-300">
+          The information we collect is used to provide, maintain, and improve our services, communicate with you, and personalize content. We do not sell your personal data to third parties.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-2xl font-semibold mb-3">3. Data Security</h4>
+        <p class="text-base text-gray-300">
+          We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-2xl font-semibold mb-3">4. Cookies & Tracking</h4>
+        <p class="text-base text-gray-300">
+          Our site may use cookies to enhance user experience and analyze site usage. You can control cookie settings through your browser preferences.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-2xl font-semibold mb-3">5. Your Rights</h4>
+        <p class="text-base text-gray-300">
+          You have the right to access, correct, or delete your personal data. To make a request, please contact us at <a href="mailto:privacy@funnkar.com" class="text-red-400 underline">privacy@funnkar.com</a>.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-2xl font-semibold mb-3">6. Updates to This Policy</h4>
+        <p class="text-base text-gray-300">
+          We may update this privacy policy from time to time. Changes will be posted on this page with an updated revision date.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Form Section -->
+  <section class="bg-[#040404] px-8 md:px-24 py-16 fade-in">
+    <h2 class="text-3xl font-bold mb-8 text-center text-red-500">Contact Us</h2>
+    <p class="text-lg text-center text-gray-300 mb-6">Have any questions or concerns? Feel free to reach out to us directly through the form below.</p>
+
+    <form action="submit_form.php" method="POST" class="max-w-2xl mx-auto bg-black p-8 rounded-lg shadow-lg">
+      <div class="space-y-6">
+        <div>
+          <label for="name" class="block text-lg text-gray-300 mb-2">Your Name</label>
+          <input type="text" id="name" name="name" class="w-full p-3 bg-[#222] text-white rounded-md" required>
+        </div>
+
+        <div>
+          <label for="email" class="block text-lg text-gray-300 mb-2">Your Email</label>
+          <input type="email" id="email" name="email" class="w-full p-3 bg-[#222] text-white rounded-md" required>
+        </div>
+
+        <div>
+          <label for="message" class="block text-lg text-gray-300 mb-2">Your Message</label>
+          <textarea id="message" name="message" rows="5" class="w-full p-3 bg-[#222] text-white rounded-md" required></textarea>
+        </div>
+
+        <div class="text-center">
+          <button type="submit" class="px-8 py-3 bg-red-500 text-white font-medium rounded-full hover:bg-red-600 transition">Send Message</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section class="bg-[#111] px-8 md:px-20 py-16 fade-in text-center md:text-center">
+    <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+    <p class="text-lg mb-2">Email: <a href="mailto:info@funnkar.com" class="text-red-400 underline">info@funnkar.com</a></p>
+    <p class="mb-6 text-lg">New York, NY</p>
+    <div class="flex space-x-6 justify-center mb-6">
+      <a href="#"><img src="fb.png" alt="Facebook" class="w-10 "/></a>
+      <a href="#"><img src="x.png" alt="Twitter" class="w-10"/></a>
+      <a href="#"><img src="insta.png" alt="Instagram" class="w-10"/></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm text-gray-500 py-6 bg-black">
+    © 2025 Funnkar Global Network. All rights reserved.
+  </footer>
+
+</body>
+</html>
